@@ -1,0 +1,9 @@
+# File to be omitted from public access
+# Java build files
+*.jar
+*.class
+*.war
+*.ear
+
+# VS Code
+.vscode/
